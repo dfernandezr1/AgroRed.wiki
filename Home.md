@@ -8,4 +8,3 @@ Integrantes | Correo | Rol
 -- | -- | --
 Diego Alejandro Fernandez Rodriguez | dfernandezr1@ucentral.edu.co | Desarrollador
 Vinni | vinni9@gmail.com | Asesor
--- | -- | --
