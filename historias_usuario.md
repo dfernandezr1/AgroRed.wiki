@@ -72,15 +72,6 @@ HU045 | Mensajes de error en UI | S | Media | @Diego | Front
 HU046 | Notificaciones tipo toast | S | Media | @Diego | Front
 
 ## Sprint 7
-
-Código | Nombre | PU | Prioridad | Responsable | Área
--- | -- | -- | -- | -- | --
-HU047 | Gestión de departamentos | S | Media | @Diego | Back
-HU048 | Gestión de municipios | S | Media | @Diego | Back
-HU049 | Relación usuario con ubicación | S | Alta | @Diego | Back
-HU050 | Selector de departamento/municipio | S | Alta | @Diego | Front
-
-## Sprint 8
 Código | Nombre | PU | Prioridad | Responsable | Área
 -- | -- | -- | -- | -- | --
 HU056 | Notificación de nuevo pedido | S | Alta | @Diego | Back
