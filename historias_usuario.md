@@ -59,5 +59,6 @@ HU036 | Listar usuarios del sistema | S | Alta | @Diego | Back
 HU037 | Activar o desactivar usuarios | S | Alta | @Diego | Back
 HU038 | Ver detalle de usuario | S | Media | @Diego | Back
 HU039 | Gestión de roles de usuario | M | Alta | @Diego | Back
-HU040 | Panel administrativo | S  | Alta  | @Diego  |  Front
+HU040 | Panel administrativo | M | Alta | @Diego | Front
+HU041 | Vista de usuarios (admin) | S | Alta | @Diego | Front
 
