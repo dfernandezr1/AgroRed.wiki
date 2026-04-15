@@ -62,3 +62,28 @@ HU039 | Gestión de roles de usuario | M | Alta | @Diego | Back
 HU040 | Panel administrativo | M | Alta | @Diego | Front
 HU041 | Vista de usuarios (admin) | S | Alta | @Diego | Front
 
+## Sprint 6
+Código | Nombre | PU | Prioridad | Responsable | Área
+-- | -- | -- | -- | -- | --
+HU042 | Validación avanzada de formularios | M | Alta | @Diego | Back
+HU043 | Manejo de errores centralizado | S | Alta | @Diego | Back
+HU044 | Protección de rutas sensibles | S | Alta | @Diego | Back
+HU045 | Mensajes de error en UI | S | Media | @Diego | Front
+HU046 | Notificaciones tipo toast | S | Media | @Diego | Front
+
+## Sprint 7
+
+Código | Nombre | PU | Prioridad | Responsable | Área
+-- | -- | -- | -- | -- | --
+HU047 | Gestión de departamentos | S | Media | @Diego | Back
+HU048 | Gestión de municipios | S | Media | @Diego | Back
+HU049 | Relación usuario con ubicación | S | Alta | @Diego | Back
+HU050 | Selector de departamento/municipio | S | Alta | @Diego | Front
+
+## Sprint 8
+Código | Nombre | PU | Prioridad | Responsable | Área
+-- | -- | -- | -- | -- | --
+HU056 | Notificación de nuevo pedido | S | Alta | @Diego | Back
+HU057 | Notificación de cambio de estado | S | Alta | @Diego | Back
+HU058 | Visualización de notificaciones | S | Media | @Diego | Front
+HU059 | Indicador de notificaciones | XS | Media | @Diego | Front
