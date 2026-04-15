@@ -52,3 +52,12 @@ HU033 | Visualización de reportes | S | Media | @Diego | Front
 HU034 | Gráficas estadísticas | S | Media | @Diego | Front
 HU035 | Mejora de experiencia UX | M | Media | @Diego | Front
 
+## Sprint 5
+Código | Nombre | PU | Prioridad | Responsable | Área
+-- | -- | -- | -- | -- | --
+HU036 | Listar usuarios del sistema | S | Alta | @Diego | Back
+HU037 | Activar o desactivar usuarios | S | Alta | @Diego | Back
+HU038 | Ver detalle de usuario | S | Media | @Diego | Back
+HU039 | Gestión de roles de usuario | M | Alta | @Diego | Back
+HU040 | Panel administrativo | S  | Alta  | @Diego  |  Front
+
