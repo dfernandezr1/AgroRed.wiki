@@ -18,8 +18,3 @@
 * [Tecnologías](tecnologias)
 * [Estructura del Proyecto](estructura)
 ***
-
-#### RESULTADOS ####
-* [Reportes](reportes)
-* [Conclusiones](conclusiones)
-***
