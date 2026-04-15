@@ -1,3 +1,23 @@
+Ingeniero de RQ | Usuario Funcional | Revisado | Fecha
+-- | -- | -- | --
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 02/17/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 02/19/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 02/24/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 02/3/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/5/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/10/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/12/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/17/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/19/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/17/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/24/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/26/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 03/31/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 04/02/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 04/07/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez | Si | 04/10/2026
+Diego Alejandro Fernández Rodríguez | Diego Alejandro Fernández Rodríguez |  | 04/14/2026
+
 ## Requerimientos Funcionales
 
 Código | Nombre | Descripción | Prioridad
